@@ -1,0 +1,1 @@
+![](https://www.google.com/imgres?q=algoritmos&imgurl=https%3A%2F%2Fia-colombia.co%2Fwp-content%2Fuploads%2F2022%2F07%2Falgoritmos-7.png&imgrefurl=https%3A%2F%2Fia-colombia.co%2Fel-lado-maravilloso-de-los-algoritmos%2F&docid=bxNxvbdCvQ0V4M&tbnid=9dwtRd0qa8tveM&vet=12ahUKEwipj-nsnauFAxUrTDABHS-7AWMQM3oECF4QAA..i&w=1536&h=500&hcb=2&ved=2ahUKEwipj-nsnauFAxUrTDABHS-7AWMQM3oECF4QAA)
