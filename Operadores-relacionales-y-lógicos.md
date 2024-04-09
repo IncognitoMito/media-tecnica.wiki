@@ -1,1 +1,1 @@
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOlZ57V3SkW8afu_lwBtsyP3_0gTYw5Kie9z9A1Yst7g&s
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOlZ57V3SkW8afu_lwBtsyP3_0gTYw5Kie9z9A1Yst7g&s)
