@@ -1,1 +1,3 @@
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOlZ57V3SkW8afu_lwBtsyP3_0gTYw5Kie9z9A1Yst7g&s)
+Sirven para evaluar expresiones compuestas de tipo lógico, cuya resultado, por tanto, resultará cierto o falso, true o false . 
+![Captura de pantalla 2024-04-09 081638](https://github.com/IncognitoMito/media-tecnica/assets/125398563/926f6d7d-b073-4525-a351-3889b8b5f30c)
