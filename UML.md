@@ -2,7 +2,7 @@
 ![Captura de pantalla 2024-04-23 100623](https://github.com/IncognitoMito/media-tecnica/assets/125398563/a9a297c3-bc8c-447d-a3fb-5dfcf84bca16)
 ![WhatsApp Image 2024-04-26 at 10 17 58 AM](https://github.com/IncognitoMito/media-tecnica/assets/125398563/33d47306-21c0-4a6f-9582-a06eceb05628)
 **1.-) **
-_ Hay en total 10 clases en el diagrama:_
+_ Hay en total 9 clases en el diagrama:_
 
 1.Personas:
 
