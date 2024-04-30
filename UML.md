@@ -84,3 +84,7 @@ Entre NotaDeEvolución y Atencionhospitalaria: Una atención médica hospitalari
 Herencia
 
 El diagrama de UML presenta una relación de herencia entre las clases Atencion y Atencionhospitalaria. Una atención médica hospitalaria es un tipo específico de atención médica, por lo que hereda las características y comportamientos de la clase Atencion.
+![Captura de pantalla 2024-04-29 220333](https://github.com/IncognitoMito/media-tecnica/assets/125398563/f55a7113-f167-4a51-be74-2c8d51782795)
+![Captura de pantalla 2024-04-29 222331](https://github.com/IncognitoMito/media-tecnica/assets/125398563/b69136dc-97cc-4b8c-9ee2-21f7429c699a)
+
+
